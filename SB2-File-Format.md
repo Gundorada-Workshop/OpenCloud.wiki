@@ -1,0 +1,118 @@
+## Layout
+```
+header
+function_table_entry[header.func_table_entry_count]
+data
+function_data_entry
+...
+code
+  inst
+  inst
+  inst
+  ...
+function_local_data
+function_data_entry
+...
+code
+  inst
+  inst
+  inst
+  ...
+function_local_data
+...
+```
+
+## Parts
+```cpp
+struct header
+{
+  char magic[4];               // "SB2\0"
+  unk32 unk0;                  // usually the same as data_start_byte_offset but sometimes differs
+  u32 data_start_byte_offset;  // start of the data section
+  u32 func_table_start_offset; // location of the function table
+  u32 func_table_entry_count;  // number of function table entries
+  unk32 unk1;                  // usually 0
+  u32 global_variable_count;
+};
+
+struct func_table_entry
+{
+  u32 id;                        // usually aligned to 100
+  u32 function_data_byte_offset; // location of the func_data_entry
+};
+
+struct func_data_entry
+{
+  // start of the function code
+  u32 code_start_byte_offset;
+
+  // name of the function
+  u32 name_byte_offset;
+    
+  // size of the stack
+  u32 stack_byte_count;
+
+  // number of arguments
+  u32 argument_count;
+};
+```
+## Instructions And Types
+```cpp
+enum class opcode : u32
+{
+  _nop        = 0,
+  _push_stack = 1,
+  _push_ptr   = 2,
+  _push       = 3,
+  _pop        = 4,
+  _deref      = 5,
+  _add        = 6,
+  _sub        = 7,
+  _mul        = 8,
+  _div        = 9,
+  _mod        = 10,
+  _neg        = 11,
+  _itof       = 12,
+  _ftoi       = 13,
+  _cmp        = 14,
+  _ret        = 15,
+  _jmp        = 16,
+  _bf         = 17,
+  _bt         = 18,
+  _call       = 19,
+  _print      = 20,
+  _ext        = 21,
+  _unk0       = 22,
+  _yld        = 23,
+  _and        = 24,
+  _or         = 25,
+  _not        = 26,
+  _exit       = 27,
+  _unk1       = 28,
+  _sin        = 29,
+  _cos        = 30,
+  count
+};
+
+enum class data_type : u32
+{
+  invalid,
+  _int = 1,
+  _flt = 2,
+  _str = 3,
+  _ptr = 4,
+  count
+};
+
+// note: sub 40 from the arg for some reason
+enum class comparision_function : u32
+{
+  _eq = 0,
+  _ne = 1,
+  _lt = 2,
+  _le = 3,
+  _gt = 4,
+  _ge = 5,
+  count
+};
+```
