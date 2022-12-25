@@ -27,11 +27,11 @@ function_local_data
 struct header
 {
   char magic[4];               // "SB2\0"
-  unk32 unk0;                  // usually the same as data_start_byte_offset but sometimes differs
+  u32 unk0;                  // usually the same as data_start_byte_offset but sometimes differs
   u32 data_start_byte_offset;  // start of the data section
   u32 func_table_start_offset; // location of the function table
   u32 func_table_entry_count;  // number of function table entries
-  unk32 unk1;                  // usually 0
+  u32 unk1;                  // usually 0
   u32 global_variable_count;   //
 
   // these are all usually 0
