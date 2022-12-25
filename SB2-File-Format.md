@@ -33,6 +33,17 @@ struct header
   u32 func_table_entry_count;  // number of function table entries
   unk32 unk1;                  // usually 0
   u32 global_variable_count;   //
+
+  // these are all usually 0
+  u32 unk2;
+  u32 unk3;
+  u32 unk4;
+  u32 unk5;
+  u32 unk6;
+  u32 unk7;
+  u32 unk8;
+  u32 unk9;
+  u32 unk10;
 };
 
 struct func_table_entry
