@@ -1,7 +1,7 @@
 ## Layout
 ```
 header
-function_table_entry[header.func_table_entry_count]
+function_table_entry[header.function_count]
 program_local_data
 function_data_entry
 code
@@ -26,8 +26,8 @@ struct header
   char magic[4];               // "SB2\0"
   u32 unk0;                    // usually the same as data_start_byte_offset but sometimes differs
   u32 data_start_byte_offset;  // start of the data section
-  u32 func_table_start_offset; // location of the function table
-  u32 func_table_entry_count;  // number of function table entries
+  u32 header_byte_count;       // location of the function table
+  u32 function_count;          // number of functions
   u32 unk1;                    // usually 0
   u32 global_variable_count;   //
 
