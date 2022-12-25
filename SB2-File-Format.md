@@ -51,7 +51,7 @@ struct func_data_entry
 ```
 ## Instructions And Types
 ```cpp
-enum class opcode : u32
+enum opcode : u32
 {
   _nop        = 0,
   _push_stack = 1,
@@ -87,7 +87,7 @@ enum class opcode : u32
   count
 };
 
-enum class data_type : u32
+enum data_type : u32
 {
   invalid,
   _int = 1,
@@ -98,7 +98,7 @@ enum class data_type : u32
 };
 
 // note: sub 40 from the arg for some reason
-enum class comparision_function : u32
+enum comparision_function : u32
 {
   _eq = 0,
   _ne = 1,
