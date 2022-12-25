@@ -32,7 +32,7 @@ struct header
   u32 func_table_start_offset; // location of the function table
   u32 func_table_entry_count;  // number of function table entries
   unk32 unk1;                  // usually 0
-  u32 global_variable_count;
+  u32 global_variable_count;   //
 };
 
 struct func_table_entry
@@ -43,17 +43,10 @@ struct func_table_entry
 
 struct func_data_entry
 {
-  // start of the function code
-  u32 code_start_byte_offset;
-
-  // name of the function
-  u32 name_byte_offset;
-    
-  // size of the stack
-  u32 stack_byte_count;
-
-  // number of arguments
-  u32 argument_count;
+  u32 code_start_byte_offset; // start of code
+  u32 name_byte_offset;       // location of the name (usually stripped)
+  u32 stack_size;             // 
+  u32 argument_count;         // number of arguments for this function
 };
 ```
 ## Instructions And Types
