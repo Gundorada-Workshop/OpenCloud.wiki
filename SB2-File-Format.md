@@ -48,7 +48,7 @@ struct header
 
 struct func_table_entry
 {
-  u32 id;                        // usually aligned to 100
+  u32 id;                        // usually aligned to 50
   u32 function_data_byte_offset; // location of the func_data_entry
 };
 
@@ -58,6 +58,18 @@ struct func_data_entry
   u32 name_byte_offset;       // location of the name (usually stripped)
   u32 stack_size;             // 
   u32 argument_count;         // number of arguments for this function
+
+  // these are usually 0
+  u32 unk0;
+  u32 unk1;
+  u32 unk2;
+  u32 unk3;
+  u32 unk4;
+  u32 unk5;
+  u32 unk6;
+  u32 unk7;
+  u32 unk8;
+  u32 unk9; 
 };
 ```
 ## Instructions And Types
