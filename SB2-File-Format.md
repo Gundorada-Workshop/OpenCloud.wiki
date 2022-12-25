@@ -24,11 +24,11 @@ function_local_data
 struct header
 {
   char magic[4];               // "SB2\0"
-  u32 unk0;                  // usually the same as data_start_byte_offset but sometimes differs
+  u32 unk0;                    // usually the same as data_start_byte_offset but sometimes differs
   u32 data_start_byte_offset;  // start of the data section
   u32 func_table_start_offset; // location of the function table
   u32 func_table_entry_count;  // number of function table entries
-  u32 unk1;                  // usually 0
+  u32 unk1;                    // usually 0
   u32 global_variable_count;   //
 
   // these are all usually 0
@@ -43,13 +43,13 @@ struct header
   u32 unk10;
 };
 
-struct func_table_entry
+struct function_table_entry
 {
   u32 id;                        // usually aligned to 50
   u32 function_data_byte_offset; // location of the func_data_entry
 };
 
-struct func_data_entry
+struct function_data_entry
 {
   u32 code_start_byte_offset; // start of code
   u32 name_byte_offset;       // location of the name (usually stripped)
