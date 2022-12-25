@@ -12,14 +12,12 @@ code
   ...
 function_local_data
 function_data_entry
-...
 code
   inst
   inst
   inst
   ...
 function_local_data
-...
 ```
 
 ## Parts
