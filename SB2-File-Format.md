@@ -4,7 +4,6 @@ header
 function_table_entry[header.func_table_entry_count]
 data
 function_data_entry
-...
 code
   inst
   inst
