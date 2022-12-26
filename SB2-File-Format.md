@@ -21,7 +21,7 @@ function_local_data
 struct header
 {
   char magic[4];                // "SB2\0"
-  u32 unk_function_data_offset; // some function data entry of unknown importance (init?)
+  u32 unk_function_data_offset; // some function data entry of unknown importance (usually stubbed to return 0)
   u32 code_start_byte_offset;   // first function data entry
   u32 header_byte_count;        // end of the header (location of the function table)
   u32 external_function_count;  // number of functions exported in function table
