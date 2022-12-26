@@ -26,7 +26,7 @@ struct header
   u32 unk_function_data_ptr;   // some unknown function
   u32 code_start_byte_offset;  // first function data entry
   u32 header_byte_count;       // end of the header (location of the function table)
-  u32 function_count;          // number of functions
+  u32 external_function_count; // number of functions exported in function table
   u32 unk0;                    // usually 0
   u32 global_variable_count;   //
 
