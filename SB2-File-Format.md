@@ -3,14 +3,12 @@
 header
 external_function_table_entry[header.external_function_count]
 function_data_entry
-code
   inst
   inst
   inst
   ...
 function_local_data
 function_data_entry
-code
   inst
   inst
   inst
