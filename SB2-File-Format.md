@@ -70,7 +70,7 @@ struct function_data_entry
 ```cpp
 enum opcode : u32
 {
-  _nop        = 0,
+  _end        = 0,
   _push_stack = 1,
   _push_ptr   = 2,
   _push       = 3,
@@ -92,7 +92,7 @@ enum opcode : u32
   _call       = 19,
   _print      = 20,
   _ext        = 21,
-  _unk0       = 22,
+  _nop        = 22,
   _yld        = 23,
   _and        = 24,
   _or         = 25,
