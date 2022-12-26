@@ -1,7 +1,7 @@
 ## Layout
 ```
 header
-external_function_table_entry[header.function_count]
+external_function_table_entry[header.external_function_count]
 function_data_entry
 code
   inst
