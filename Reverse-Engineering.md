@@ -20,5 +20,8 @@ While in the code browser:
 - Right click and select `Run Script`
 - A model will appear asking you to select a file, select your save state.
 
+### Filling Out Structures and Classes
+TODO
+
 ## IDA
 TODO
