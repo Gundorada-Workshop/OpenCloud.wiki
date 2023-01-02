@@ -171,3 +171,19 @@ Integer
 │     unused     │      value     │     opcode     │
 └────────────────┴────────────────┴────────────────┘
 ```
+
+| Opcode | Name | Encoding Type  |
+|--------|------|----------------|
+| 0x00   | end  | Empty          |
+| 0x01   | psh  | Push Relative  |
+| 0x02   | psh  | Push Relative  |
+| 0x03   | psh  | Push Immediate |
+| 0x04   | pop  | Empty          |
+| 0x05   | drf  | Empty          |
+| 0x06   | add  | Empty          |
+| 0x07   | sub  | Empty          |
+| 0x08   | mul  | Empty          |
+| 0x09   | div  | Empty          |
+| 0x0A   | mod  | Empty          |
+| 0x0B   | neg  | Empty          |
+| 0x0C   | itf  | Empty          |
