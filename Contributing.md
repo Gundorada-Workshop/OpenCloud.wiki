@@ -29,3 +29,6 @@ TODO
 - Open OpenCloud.sln
 - Right click the conda project and select Set as Startup Project
 - Build or Debug
+
+## Coding Guidelines
+TODO
