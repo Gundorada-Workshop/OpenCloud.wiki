@@ -12,3 +12,20 @@
 - `test`: Testing directory
   - `game-test`: Tests for specific parts of the game logic
   - `common-test`: Tests for everything else
+
+## Checking Out
+TODO
+
+## Extracting Game Data
+TODO
+
+## Building
+### OpenCloud
+- Open OpenCloud.sln
+- Right click the host project and select Set as Startup Project
+- Build or Debug
+
+### Conda
+- Open OpenCloud.sln
+- Right click the conda project and select Set as Startup Project
+- Build or Debug
