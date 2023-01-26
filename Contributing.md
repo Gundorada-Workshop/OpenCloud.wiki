@@ -13,6 +13,29 @@
   - `game-test`: Tests for specific parts of the game logic
   - `common-test`: Tests for everything else
 
+## Project Modules
+### Common
+- `aligned_allocator`: Used when std types (`std::vector`) need heap allocations aligned to a specific boundary (for use in SIMD, for example)
+- `bits`: Contains a bunch of helpers for dealing with sign extending, portable booleans and bit manipulation.
+- `clock`: Wall clock implementation and `stopwatch` timer class
+- `console`: Helpers for writing to the debug console (not currently thread-safe)
+- `console_logger`: Registers the logger with the logging system. Subject to move at a latter time.
+- `constants`: Bunch of useful constants. Perhaps not my best idea. Subject to remove.
+- `data_stream`: Various classes for dealing with byte streams.
+- `debug`: Debugging helpers and macros
+- `dynamic_library`: Helper class for dealing with `.dll`s and `.so`s
+- `file_helpers`: Number of helper functions for dealing with filesystems
+- `helpers`: Currently only holds a custom `to_underlying` function with C++20 support
+- `log`: The logger. Implemented as a callback system. Register a logger and provide the logic for it in a callback function which gets executed when a log event happens. Also not thread safe yet.
+- `macros`: A number of preprocessor macros such as `ALWAYS_INLINE` and `MAYBE_UNUSED`.
+- `math`: Math functions
+- `platform`: Describes the host platform.
+- `scoped_function`: Helper for RAII-style cleanup of non-RAII-style code
+- `strings`: Helper functions for dealing with strings
+- `synchro`: Threading helpers
+- `types`: Type aliases
+- `window_handle`: Struct for dealing with window system integration.
+
 ## Checking Out
 TODO
 
