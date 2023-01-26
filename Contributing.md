@@ -14,6 +14,11 @@
   - `common-test`: Tests for everything else
 
 ## Project Modules
+- `code/common`: OS abstractions and commonly used types and helpers
+- `code/graph`: Shared graphics types and helpers
+- `code/dc2`: Engine code and RE (name subject to change)
+- `code/host`: Host interface. Implements everything for interacting with the host system including input, message pump, logging, etc
+- `code/script`: `RS` and `SPI` scripting engines (note: currently some of the scripting is still in `dc2`)
 ### Common
 - `aligned_allocator`: Used when std types (`std::vector`) need heap allocations aligned to a specific boundary (for use in SIMD, for example)
 - `bits`: Contains a bunch of helpers for dealing with sign extending, portable booleans and bit manipulation.
