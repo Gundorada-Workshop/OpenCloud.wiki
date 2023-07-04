@@ -2,7 +2,7 @@
 
 | Component       | Requirement    |
 |-----------------|----------------|
-| CPU             | 4 Cores, AVX and FMA Support |
+| CPU             | 4 Cores, AVX and FMA3 Support |
 | GPU             | Vulkan 1.0 Support |
 | RAM             | 4GB            |
 
