@@ -19,7 +19,7 @@ Alternatively you can use the settings menu and navigate to "System" and then "A
 
 Then simply either use your favorite search engine and type the name of your model followed by "specs" or use one of the many websites which catalog information about processors. Here is an example of one such website's listing for the Ryzen 5600X shown in the screenshots above: 
 
-https://www.notebookcheck.net/AMD-Ryzen-5-5600X-Processor-Benchmarks-and-Specs.508454.0.html
+[Ryzen 5600x Specs](https://www.notebookcheck.net/AMD-Ryzen-5-5600X-Processor-Benchmarks-and-Specs.508454.0.html)
 
 ### Method 2
 A number of applications provide information about your CPU without the need to look it up from a model name. On linux this can be done with a simple command by typing `cat /proc/cpuinfo`. On Windows the best way to do it is with CPUZ. Navigate to this website: https://www.cpuid.com/softwares/cpu-z.html and select "Setup English" and then "Download". Then open CPUZ and go to the CPU tab:
@@ -30,9 +30,9 @@ A number of applications provide information about your CPU without the need to 
 ## AVX Support
 Most CPUs these days support AVX with the exception of low-powered Intels. The project does not currently rely on the AVX2 instruction set but it may do so in the future so it's good to have. Officially we require AVX as it extends SSE4 with useful instructions for vector math. It's possible to emulate some of these instructions on older processors but we've decided to focus on other things.
 
-https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#CPUs_with_AVX
+[CPUs with AVX support on Wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#CPUs_with_AVX)
 
-https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#CPUs_with_AVX2
+[CPUs with AVX2 support on Wikipedia](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#CPUs_with_AVX2)
 
 ## ARM Support
 Not currently supported. AARCH64 and Neon are expected to be requirements when/if it is supported.
