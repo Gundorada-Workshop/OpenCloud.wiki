@@ -49,4 +49,4 @@ Any decently modern distro should work. We do not officially support any package
 ## Windows
 10 or 11
 
-We **do not** support 7, 8, or 8.1 but the project may compile and run on those versions. We don't accept bug reports or pull requests for versions of Windows earlier than 10.
+[[What about Windows 7? | Questions-And-Answers#windows-7]]
