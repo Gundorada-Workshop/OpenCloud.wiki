@@ -6,6 +6,26 @@
 | GPU             | Vulkan 1.0 Support |
 | RAM             | 4GB            |
 
+## How Do I Find Information About My CPU?
+### Method 1
+Technical information about your CPU can be researched from it's model name. Depending on your platform there may be a number of ways to find the model name. On Windows it is shown in the "Performance" tab of your task manager which can be accessed by ctrl+alt+del, right clicking the Windows icon in your task bar or by searching for it in the search bar in the Windows menu.
+
+![Task Manager](https://github.com/Gundorada-Workshop/OpenCloud/assets/104118424/d4a16596-6a77-4a7f-ac87-0a0eb657f231)
+
+Alternatively you can use the settings menu and navigate to "System" and then "About":
+
+![Settings](https://github.com/Gundorada-Workshop/OpenCloud/assets/104118424/e5fc02dc-9e3c-406f-a255-1c3b77f87059)
+
+Then simply either use your favorite search engine and type the name of your model followed by "specs" or use one of the many websites which catalog information about processors. Here is an example of one such website's listing for the Ryzen 5600X shown in the screenshots above: 
+
+https://www.notebookcheck.net/AMD-Ryzen-5-5600X-Processor-Benchmarks-and-Specs.508454.0.html
+
+### Method 2
+A number of applications provide information about your CPU without the need to look it up from a model name. On linux this can be done with a simple command by typing `cat /proc/cpuinfo`. On Windows the best way to do it is with CPUZ. Navigate to this website: https://www.cpuid.com/softwares/cpu-z.html and select "Setup English" and then "Download". Then open CPUZ and go to the CPU tab:
+
+![CPU-Z](https://github.com/Gundorada-Workshop/OpenCloud/assets/104118424/07c16665-1c28-4c87-99de-a3e6f71f42eb)
+
+
 ## AVX Support
 Most CPUs these days support AVX with the exception of low-powered Intels. The project does not currently rely on the AVX2 instruction set but it may do so in the future so it's good to have. Officially we require AVX as it extends SSE4 with useful instructions for vector math. It's possible to emulate some of these instructions on older processors but we've decided to focus on other things.
 
