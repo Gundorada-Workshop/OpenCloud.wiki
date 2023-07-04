@@ -6,6 +6,7 @@
 | GPU             | Vulkan 1.0 Support |
 | RAM             | 4GB            |
 
+[[Why The Modern Requirements? | Questions-And-Answers#why-does-opencloud-have-such-modern-system-requirements]]
 ## How Do I Find Information About My CPU?
 ### Method 1
 Technical information about your CPU can be researched from it's model name. Depending on your platform there may be a number of ways to find the model name. On Windows it is shown in the "Performance" tab of your task manager which can be accessed by ctrl+alt+del, right clicking the Windows icon in your task bar or by searching for it in the search bar in the Windows menu.
