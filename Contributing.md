@@ -60,6 +60,7 @@ TODO
   - `f32` instead of `float`
   - `f64` instead of `double`
   - `u32` instead of `uint32_t`
+  - `b8` instead of `bool`
 - Do not use `std::filesystem`
   - use `file_helpers.h` instead
 - Do not use `std::cout` or similar C++ style output streams
